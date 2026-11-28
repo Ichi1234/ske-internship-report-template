@@ -12,7 +12,7 @@ The main outcome of this internship was learning how a professional team builds 
     \item \textbf{Pre-production documents}:
     \begin{itemize}[label=$\circ$]
         \item \textbf{Game Design Document (GDD)}: I learned that a GDD is the single source of truth for the project, so it must be detailed enough for a new team member to start working without asking questions. This means including exact formulas and a complete feature list, not only a description of what the player can do. My university elective game course had only covered the high-level approach, so writing at this level of detail showed me that the document has to carry the decisions I would otherwise keep in my head. It also forced me to think through each system before building it.
-        \item \textbf{Design pillars}: I learned that a game should be built around a small set of design pillars, which state the core experience the game must deliver. Four is the recommended number, although it is not a strict rule. Every feature should support at least one pillar, and a feature that does not relate to any of them should be cut, even if it sounds interesting. My GDD defines four pillars centered on movement, enemy readability, player skill, and positioning. They give me a way to judge a feature by asking which pillar it serves, instead of by whether I happen to like it.
+        \item \textbf{Design pillars}: I learned that a game should be built around a small set of design pillars, which state the core experience the game must deliver. Four is the recommended number, although it is not a strict rule. Every feature should support at least one pillar, and a feature that does not relate to any of them should be cut, even if it sounds interesting. My GDD~\cite{uthaiwiwatkul2026pointrungdd} defines four pillars centered on movement, enemy readability, player skill, and positioning. They give me a way to judge a feature by asking which pillar it serves, instead of by whether I happen to like it.
         \pagebreak
         \item \textbf{Living documents}: I learned that design documents in the game industry are living documents. They are not written once and filed away; they are versioned and revised as playtesting and production reveal what works. Values that are not yet final are marked to be tuned during production, and sections that depend on unfinished features are flagged for redesign, so a reader can tell what is settled and what is still open.
         \item \textbf{Technical Design Document (TDD)}: I learned that the TDD separates \textit{how} the game is built from \textit{what} the game does, which is the GDD's job. Mine covered the layer list, the collision matrix, and how game data is stored in ScriptableObjects. Deciding these engine-level details in advance meant that the team could build on the same setup, instead of each person making their own choices.
@@ -44,7 +44,7 @@ The main outcome of this internship was learning how a professional team builds 
         \item \textbf{Self-awareness}: I learned that the easiest way to find my blind spots is to ask the people around me, because they see a wider picture than I do. I also learned about a common pattern in which people who have just started learning a topic overestimate their skill until they meet new knowledge, and that recognizing what I do not yet know is the important step.
     \end{itemize}
 \pagebreak
-    \item \textbf{Industry and marketing}: I learned why developers exhibit at events such as Tokyo Game Show or Thailand Game Show. The first reason is that developers can watch players in person and see how they really behave. I experienced this during my previous cooperative education project at Kyoto Institute of Technology in Japan, where I developed a horror game and ran a user study with seven participants who played it while I observed. Seeing their reactions and hearing their comments directly helped me understand the game better than the questionnaire results alone. The second reason is that events let developers collect wishlists, and the third is that they build connections within the industry. Attending as a visitor also allows developers to play other games and ask their creators how particular features were implemented.
+    \item \textbf{Industry and marketing}: I learned why developers exhibit at events such as Tokyo Game Show or Thailand Game Show. The first reason is that developers can watch players in person and see how they really behave. I experienced this during my previous cooperative education project at Kyoto Institute of Technology in Japan, where I developed a horror game and ran a user study with seven participants who played it while I observed~\cite{uthaiwiwatkul2026mashimareport}. Seeing their reactions and hearing their comments directly helped me understand the game better than the questionnaire results alone. The second reason is that events let developers collect wishlists, and the third is that they build connections within the industry. Attending as a visitor also allows developers to play other games and ask their creators how particular features were implemented.
 \end{itemize}
 
 \subsection{Focus Choice and Scope Adjustment}
@@ -102,7 +102,7 @@ Table~\ref{tab:timeline} shows the time spent on each phase of the company proje
         \textbf{Phase} & \textbf{Mashima} & \textbf{Company project} \\
         \midrule
         Pitching (three ideas) & Not done & 14 days \\
-        Game Design Document & about 2 to 3 hours & 8 days \\
+        Game Design Document & about 2 to 3 hours~\cite{uthaiwiwatkul2026mashimagdd} & 8 days \\
         Technical Design Document & Not done & 2 days 5 hours \\
         UML class diagram & Not done & 3 days 1 hour \\
         Prototype & Not done & 10 days \\
@@ -163,7 +163,7 @@ Table~\ref{tab:comparison} summarizes the differences I observed between my solo
         \midrule
         Pre-production & 7 of about 60 calendar days & About 48 of 97 calendar days \\
         Prototype & None & 10 days, written to be discarded \\
-        Documents & GDD in about 2 to 3 hours & GDD, TDD, and UML class diagram over about 13 days of work \\
+        Documents & GDD in about 2 to 3 hours~\cite{uthaiwiwatkul2026mashimagdd} & GDD, TDD, and UML class diagram over about 13 days of work \\
         Feedback & Weekly meetings with positive feedback only & Pull request review, with critical comments \\
         Code review & None & Strict review until the last two weeks, then lighter; 85 pull requests in total \\
         AI use & Used for the GDD & Not used, by company rule \\
