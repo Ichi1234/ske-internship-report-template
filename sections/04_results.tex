@@ -21,7 +21,7 @@ The main outcome of this internship was learning how a professional team builds 
 
     \item \textbf{Development process}:
     \begin{itemize}[label=$\circ$]
-        \item \textbf{Prototyping}: I learned to begin with a quick prototype that proves the concept and lets other people play the game early. Because prototype code is written for speed and is expected to be discarded, it does not have to meet production standards, which removes the pressure to make it perfect. I wrote the prototype of this project without AI assistance. I also asked my senior whether using AI to jump-start a prototype in a future project was reasonable, and the answer was that it would work for this purpose. The prototype took about ten working days, while production covers the remaining seven weeks of the internship. (see Table~\ref{tab:timeline}).
+        \item \textbf{Prototyping}: I learned to begin with a quick prototype that proves the concept and lets other people play the game early. Because prototype code is written for speed and is expected to be discarded, it does not have to meet production standards, which removes the pressure to make it perfect. I wrote the prototype of this project without AI assistance. I also asked my senior whether using AI to jump-start a prototype in a future project was reasonable, and the answer was that it would work for this purpose. The prototype took about ten working days, while production covers the remaining seven weeks of the internship (see Table~\ref{tab:timeline}).
         \item \textbf{Brainstorming}: I learned that a brainstorming session works best with three rules. The team does not recap what is already in the document, so the time goes to new ideas. Participants must not hold others back, or they may be asked to leave. Anyone can join, which keeps communication open across the team. Before this, I had only brainstormed alone, so I had not considered that a group needs rules to stay productive.
         \item \textbf{Task ordering}: I learned that the order of tasks matters as much as their estimates, because dependent work blocks later tasks if it is sequenced wrongly. I now discuss the plan with a mentor before creating tasks.
     \end{itemize}
@@ -47,8 +47,27 @@ The main outcome of this internship was learning how a professional team builds 
     \item \textbf{Industry and marketing}: I learned why developers exhibit at events such as Tokyo Game Show or Thailand Game Show. The first reason is that developers can watch players in person and see how they really behave. I experienced this during my previous cooperative education project at Kyoto Institute of Technology in Japan, where I developed a horror game and ran a user study with seven participants who played it while I observed. Seeing their reactions and hearing their comments directly helped me understand the game better than the questionnaire results alone. The second reason is that events let developers collect wishlists, and the third is that they build connections within the industry. Attending as a visitor also allows developers to play other games and ask their creators how particular features were implemented.
 \end{itemize}
 
-\subsection{Scope Adjustment}
-About two weeks before the end of the internship on 30 November, it was clear that the game would not be finished at its original scope. In my internship review, my lead asked me to choose between focusing on gaining experience and focusing on finishing the game, and gave me time to decide. I chose to finish the game and presented a reduced scope to the team, summarized in Table~\ref{tab:scope}.
+\subsection{Focus Choice and Scope Adjustment}
+My lead offered me the same choice twice during the internship, and my answer changed between the two times (Table~\ref{tab:choice}).
+
+\begin{table}[htbp]
+    \centering
+    \caption{The choice between experience and delivery}
+    \label{tab:choice}
+    \begin{tabular}{p{3cm}p{3.6cm}p{2.2cm}p{5.2cm}}
+        \toprule
+        \textbf{When} & \textbf{Choice offered} & \textbf{My decision} & \textbf{Effect on the work} \\
+        \midrule
+        Start of the internship & Focus on gaining experience or on delivering the game & Experience & I put learning the professional workflow first, and the multi-stage MVP was not a commitment to finish. \\
+        About two weeks before the end & The same choice, with a recommendation from my lead to deliver & Deliver & I reduced the MVP to a single Time Survival stage (Table~\ref{tab:scope}). \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Because I chose experience at the start, I treated learning the workflow as the main goal and did not treat an unfinished game as a failure. This is one reason that a small 2D game was not finished at its original scope. The other reason was my own optimistic task estimates, which I discuss in the Analysis.
+
+\newpage
+About two weeks before the end of the internship on 30 November, it was clear that the game would not be finished at its original scope. In my internship review, my lead asked me the same question again and recommended finishing the game, and gave me time to decide. I chose to finish the game and presented a reduced scope to the team, summarized in Table~\ref{tab:scope}.
 
 \begin{table}[htbp]
     \centering
@@ -66,10 +85,14 @@ About two weeks before the end of the internship on 30 November, it was clear th
     \end{tabular}
 \end{table}
 
-In the revised scope, the player survives enemies that spawn continuously until the timer ends. I chose a single Time Survival stage because the game feels more complete with one stage that has a clear winning condition than with several stages that are only partly finished. The player starts, survives, and either wins when the timer ends or loses, so the whole loop can be played and judged from start to end. I therefore did not see the change as a loss. The remaining work was ordered as the player camera (reusing the prototype values), the Chaser enemy, and then the stage logic. If time remains, other enemy types can be added to the same stage based on elapsed time, without designing new levels.
+In the revised scope, the player survives enemies that spawn continuously until the timer ends. I chose a single Time Survival stage because the game feels more complete with one stage that has a clear winning condition than with several stages that are only partly finished. The player starts, survives, and either wins when the timer ends or loses, so the whole loop can be played and judged from start to end. I therefore did not see the change as a loss. The remaining work was ordered as the player camera (reusing the prototype values), the Chaser enemy, and then the stage logic. Other enemy types could be added to the same stage based on elapsed time, without designing new levels, and they are deferred until after the internship.
 
+I finished the revised MVP on 28 November, two days before the end of the internship. My team still has suggestions for improving it, which I treat as the next iteration and not as a sign that the MVP was incomplete.
+
+\newpage
 \subsection{Process Data}
-Table~\ref{tab:timeline} shows the time spent on each phase of the company project, with my earlier Mashima project as a reference. The company phase durations come from my company timesheet and are counted in days of 8 working hours, while Appendix~A lists the calendar dates. Pre-production ran from 25 August to 11 October, a span of about 48 calendar days, close to half of the 97-day internship. The tasks inside it add up to about 37 timesheet days. This is more than the number of regular working days in that span because I worked overtime, so the timesheet counts the hours I worked and not only the calendar days. Production began on 12 October. I wrote this report before the internship ended on 30 November, so the production data covers the period up to the time of writing.
+Table~\ref{tab:timeline} shows the time spent on each phase of the company project, with my earlier Mashima project as a reference. The company phase durations come from my company timesheet and are counted in days of 8 working hours, while Appendix~A lists the calendar dates. Pre-production ran from 25 August to 11 October, a span of about 48 calendar days, close to half of the 97-day internship. The tasks inside it add up to about 37 timesheet days. This is more than the number of regular working days in that span because I worked overtime, so the timesheet counts the hours I worked and not only the calendar days. Production began on 12 October. I finalized this report near the end of the internship, so the production data covers the period up to 28 November.
+
 \begin{table}[htbp]
     \centering
     \caption{Time spent per phase: Mashima (solo) versus the company project}
@@ -84,17 +107,18 @@ Table~\ref{tab:timeline} shows the time spent on each phase of the company proje
         UML class diagram & Not done & 3 days 1 hour \\
         Prototype & Not done & 10 days \\
         \midrule
-        Pre-production total & About 1 week & about 37 days \\
+        Pre-production total & about 1 week & about 37 days \\
         Production & 53 days & 49 days \\
         \bottomrule
     \end{tabular}
 \end{table}
 
 \bigskip
-During production, 40 pull requests were merged and 4 were still open on 15 November, and 7 had received 20 or more review comments.
+During production, 40 pull requests were merged and 4 were still open on 15 November, and 7 had received 20 or more review comments. These figures describe the period of strict review. In the last two weeks, my lead gave me more freedom so that I could focus on delivering the game, and code review was no longer the focus. My totals rose quickly in this period, from about 49 pull requests and 600 commits around 18 November to 85 pull requests and approximately 930 commits on 28 November.
+% TODO (Ichi): confirm that the 49 and 600 figures were from around 18 November.
 
 \pagebreak
-Player movement gives a direct comparison between the prototype and production. 
+Player movement gives a direct comparison between the prototype and production.
 Table~\ref{tab:movement} shows the time spent on the same behavior in both phases. The times come from my company timesheet and count active working time only.
 
 \begin{table}[htbp]
@@ -122,9 +146,9 @@ The pull request (PR) review process was another significant source of learning.
 Compared with the prototype, where I prioritized implementation speed and expected the code to be temporary, the production code required greater attention to readability, consistency, and maintainability. These improvements are harder to measure than development time, but they represent important benefits of following a professional workflow and explain why a professional team may accept a slower development pace.
 
 \subsection{What It Cost}
-The cost was speed. Player movement took about 7 hours in the prototype and about 3.4 times as long in production (about 24 hours 45 minutes in total), counting a working day as 8 hours. Seven pull requests received 20 or more review comments, and each round of review added waiting time before a task could be merged.
+The cost was speed. Player movement took about 7 hours in the prototype and about 3.4 times as long in production (about 24 hours 45 minutes in total), counting a working day as 8 hours. Seven pull requests received 20 or more review comments, and each round of review added waiting time before a task could be merged. These figures were measured while review was strict. In the last two weeks, review was no longer the focus, and my pull request and commit counts rose quickly (see Process Data). I cannot separate how much of this faster pace came from lighter review, how much from the architecture and conventions already being in place, and how much from my focus on delivery.
 
-The slower pace, together with my optimistic task estimates, also led to the scope decision near the end of the internship. With about two weeks left and no clear path to finishing the original scope, my lead offered me an explicit choice between experience and finishing, and I chose finishing. The result was written down as a revised scope (Table~\ref{tab:scope}). I had not faced a decision like this at Mashima, where the scope did not change.
+The slower pace also contributed to the scope decision near the end of the internship, together with my choice at the start to focus on experience and with my optimistic task estimates. I do not want to present the unfinished MVP as only the result of that choice, because my estimates were too optimistic and the professional workflow was slower than my solo one. With about two weeks left and no clear path to finishing the original scope, my lead asked me the same question again and recommended delivering, and I chose to switch. The result was written down as a revised scope (Table~\ref{tab:scope}), and I delivered it on 28 November. I had not faced a decision like this at Mashima, where the scope did not change.
 
 \subsection{Solo versus Professional Workflow}
 Table~\ref{tab:comparison} summarizes the differences I observed between my solo workflow at Mashima and the professional workflow at \companyName{}.
@@ -141,15 +165,15 @@ Table~\ref{tab:comparison} summarizes the differences I observed between my solo
         Prototype & None & 10 days, written to be discarded \\
         Documents & GDD in about 2 to 3 hours & GDD, TDD, and UML class diagram over about 13 days of work \\
         Feedback & Weekly meetings with positive feedback only & Pull request review, with critical comments \\
-        Code review & None & 40 merged pull requests as of 15 November \\
+        Code review & None & Strict review until the last two weeks, then lighter; 85 pull requests in total \\
         AI use & Used for the GDD & Not used, by company rule \\
-        Scope changes & None & Reduced with my lead \\
+        Scope changes & None & Experience first, then reduced with my lead near the end \\
         \bottomrule
     \end{tabular}
 \end{table}
 
-The solo workflow gave me speed and freedom. I could move from an idea to a playable game in about 2 months, because every decision lived in my head and nobody had to be convinced. Its cost was that nothing challenged those decisions. I received only positive feedback, and I did not see my blind spots until I worked with a team. Most of the difference lies in what happened before the real game was built. At Mashima, pre-production took about one week and covered a hospital layout plan and a graybox environment, and then I moved into building the game. I wrote no separate technical design document or UML class diagram. At \companyName{}, the team first proved the concept with a prototype and then wrote a GDD, a TDD, and a UML class diagram before production began.
+The solo workflow gave me speed and freedom. I could move from an idea to a playable game in about two months, because every decision lived in my head and nobody had to be convinced. Its cost was that nothing challenged those decisions. I received only positive feedback, and I did not see my blind spots until I worked with a team. Most of the difference lies in what happened before the real game was built. At Mashima, pre-production took about one week and covered a hospital layout plan and a graybox environment, and then I moved into building the game. I wrote no separate technical design document or UML class diagram. At \companyName{}, the team first proved the concept with a prototype and then wrote a GDD, a TDD, and a UML class diagram before production began.
 
 The professional workflow moved those decisions out of my head and into documents and reviews. The GDD, TDD, and UML class diagram let other people build on my decisions, and review let them correct my code before it was merged. Its cost was the time described above, and it also demanded skills that a solo project never tested, mainly communication, asking questions early, and planning tasks realistically. These were the areas where my performance review and my own SWOT analysis agreed that I was weakest.
 
-My conclusion is that each workflow fits a different purpose. The solo workflow suits exploring an idea quickly. The professional workflow is slower, but it scales better and is easier to maintain, because the design lives in documents and reviews and not in one person's head. For a game that other people must understand, extend, and maintain over a long time, I consider the extra cost worth paying.
+My conclusion is that each workflow fits a different purpose. The solo workflow suits exploring an idea quickly. The professional workflow is slower, but in my experience it scales better and is easier to maintain, because the design lives in documents and reviews and not in one person's head. For a game that other people must understand, extend, and maintain over a long time, I consider the extra cost worth paying.
